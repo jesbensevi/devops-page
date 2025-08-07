@@ -33,7 +33,7 @@ export default function Hero() {
         
         <div className="flex flex-wrap justify-center gap-6 pt-8">
           <a
-            href="#metrics"
+            href="#results"
             className="group relative bg-gradient-to-r from-purple-600 to-purple-700 hover:from-purple-700 hover:to-purple-800 text-white px-10 py-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-purple-500/25"
           >
             <span className="relative z-10 font-medium">Ver Resultados</span>
