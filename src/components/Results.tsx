@@ -80,7 +80,7 @@ export default function Results() {
 
         {/* Results Grid */}
         <div className="grid lg:grid-cols-2 gap-12">
-          {results.map((result, index) => (
+          {results.map((result) => (
             <div key={result.id} className="group relative">
               <div className="absolute -inset-1 bg-gradient-to-r from-purple-600/20 to-purple-400/20 rounded-3xl blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               
@@ -129,7 +129,7 @@ export default function Results() {
                     </div>
                     <div className="flex-1">
                       <blockquote className="text-gray-200 italic mb-3 leading-relaxed">
-                        "{result.testimonial}"
+                        &ldquo;{result.testimonial}&rdquo;
                       </blockquote>
                       <div className="text-purple-300 text-sm font-medium">
                         {result.role}, {result.client}
